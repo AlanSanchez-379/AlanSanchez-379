@@ -74,8 +74,8 @@ También desarrollo plataformas privadas para clientes, como sistemas B2B multie
     <td><b>Frontend</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,nextjs,angular,flutter,tailwind&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,nextjs,angular,flutter,tailwind&theme=light" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cnextjs%2Cangular%2Cflutter%2Ctailwind&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cnextjs%2Cangular%2Cflutter%2Ctailwind&theme=light" />
         <img src="https://skillicons.dev/icons?i=js,ts,nextjs,angular,flutter,tailwind&theme=dark" alt="JavaScript, TypeScript, Next.js, Angular, Flutter, Tailwind CSS" />
       </picture>
     </td>
@@ -84,8 +84,8 @@ También desarrollo plataformas privadas para clientes, como sistemas B2B multie
     <td><b>Backend</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,flask,cs,dotnet&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,flask,cs,dotnet&theme=light" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cflask%2Ccs%2Cdotnet&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cflask%2Ccs%2Cdotnet&theme=light" />
         <img src="https://skillicons.dev/icons?i=python,flask,cs,dotnet&theme=dark" alt="Python, Flask, C#, .NET" />
       </picture>
     </td>
@@ -94,8 +94,8 @@ También desarrollo plataformas privadas para clientes, como sistemas B2B multie
     <td><b>Datos y cloud</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,supabase,git,vercel&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,supabase,git,vercel&theme=light" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Csupabase%2Cgit%2Cvercel&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Csupabase%2Cgit%2Cvercel&theme=light" />
         <img src="https://skillicons.dev/icons?i=postgres,supabase,git,vercel&theme=dark" alt="PostgreSQL, Supabase, Git, Vercel" />
       </picture>
     </td>
