@@ -6,7 +6,13 @@
 
 ## Hola, soy Alan 👋
 
-Construyo aplicaciones web, PWAs y sistemas a la medida para negocios: desde el modelo de datos hasta el despliegue. Me enfoco en software que se pueda mantener, con permisos y datos bien resueltos desde la base.
+Soy desarrollador full-stack en León, Guanajuato. Construyo aplicaciones web, PWAs y sistemas a la medida para negocios: desde el modelo de datos hasta el despliegue.
+
+Combino proyectos freelance con el desarrollo de herramientas internas para el área de operaciones de una empresa, donde convierto procesos y hojas de cálculo en dashboards y sistemas para dar seguimiento al trabajo del equipo. Me enfoco en software que se pueda mantener: permisos y datos bien resueltos desde la base, pruebas y documentación.
+
+- 🔨 Ahora mismo: plataforma B2B para Container Trading Co. y la v1.0 de LiftCore.
+- 🤝 Busco: negocios que necesiten un sistema a la medida, una PWA o un dashboard.
+- 📍 León, Guanajuato, México.
 
 ## Qué construyo
 
@@ -27,7 +33,48 @@ Construyo aplicaciones web, PWAs y sistemas a la medida para negocios: desde el 
   </tr>
 </table>
 
-## Proyectos destacados
+## Experiencia y proyectos privados
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🚢 Container Trading Co.</h3>
+      <p><b>Desarrollador principal</b> · nov 2026 – hoy<br /><sub>🔒 Repositorio privado del cliente</sub></p>
+      <p>Plataforma B2B multiempresa: catálogo digital, cotizador en PDF con versiones y contrapropuesta, pedidos con rastreo, facturas por parcialidades y cartera, con portal propio para cada cliente.</p>
+      <p>Toda la autorización vive en Postgres (RLS y funciones de negocio), con pruebas SQL de aislamiento entre empresas y CI. Más de 120 commits.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Supabase-0F172A?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
+        <img src="https://img.shields.io/badge/Zod-0F172A?style=flat-square&logo=zod&logoColor=3E67B1" alt="Zod" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🏋️ LiftCore</h3>
+      <p><b>Producto propio</b> · v1.0 en camino a producción<br /><sub>🔒 Repositorio privado</sub></p>
+      <p>Plataforma para entrenadores personales: clientes, rutinas, planes nutricionales, citas con composición corporal, alertas automáticas y seguimiento del progreso con gráficas y fotos.</p>
+      <p>381 pruebas de backend con 97 % de cobertura, recorridos en navegador con Playwright y repaso de seguridad OWASP Top 10.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flask-0F172A?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+        <img src="https://img.shields.io/badge/Supabase-0F172A?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
+        <img src="https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/pytest-0F172A?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>⚙️ Herramientas de operaciones</h3>
+      <p><b>Desarrollador</b> · área de operaciones de una empresa<br /><sub>🔒 Trabajo interno</sub></p>
+      <p>Dashboards de KPIs, seguimiento de planes de trabajo y automatizaciones que conectan las hojas de cálculo del equipo con reportes en tiempo real.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Apps_Script-0F172A?style=flat-square&logo=googleappsscript&logoColor=4285F4" alt="Google Apps Script" />
+        <img src="https://img.shields.io/badge/Google_Sheets-0F172A?style=flat-square&logo=googlesheets&logoColor=34A853" alt="Google Sheets" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+## Proyectos públicos
 
 <table>
   <tr>
@@ -64,8 +111,6 @@ Construyo aplicaciones web, PWAs y sistemas a la medida para negocios: desde el 
     </td>
   </tr>
 </table>
-
-También desarrollo plataformas privadas para clientes, como sistemas B2B multiempresa con Next.js y Postgres, donde los permisos y el aislamiento de datos se resuelven en la propia base de datos.
 
 ## Stack
 
