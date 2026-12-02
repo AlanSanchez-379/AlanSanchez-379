@@ -8,7 +8,7 @@
 
 Soy desarrollador full-stack en León, Guanajuato. Construyo aplicaciones web, PWAs y sistemas a la medida para negocios: desde el modelo de datos hasta el despliegue.
 
-Combino proyectos freelance con el desarrollo de herramientas internas para el área de operaciones de una empresa, donde convierto procesos y hojas de cálculo en dashboards y sistemas para dar seguimiento al trabajo del equipo. Me enfoco en software que se pueda mantener: permisos y datos bien resueltos desde la base, pruebas y documentación.
+Hoy me dedico de lleno al desarrollo freelance. Antes trabajé en el área de operaciones de una empresa, donde convertí procesos y hojas de cálculo en dashboards y sistemas para dar seguimiento al trabajo del equipo. Me enfoco en software que se pueda mantener: permisos y datos bien resueltos desde la base, pruebas y documentación.
 
 - 🔨 Ahora mismo: plataforma B2B para Container Trading Co. y la v1.0 de LiftCore.
 - 🤝 Busco: negocios que necesiten un sistema a la medida, una PWA o un dashboard.
@@ -63,7 +63,7 @@ Combino proyectos freelance con el desarrollo de herramientas internas para el �
     </td>
     <td width="33%" valign="top">
       <h3>⚙️ Herramientas de operaciones</h3>
-      <p><b>Desarrollador</b> · área de operaciones de una empresa<br /><sub>🔒 Trabajo interno</sub></p>
+      <p><b>Desarrollador</b> · área de operaciones de una empresa · jun – dic 2026<br /><sub>🔒 Trabajo interno</sub></p>
       <p>Dashboards de KPIs, seguimiento de planes de trabajo y automatizaciones que conectan las hojas de cálculo del equipo con reportes en tiempo real.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
