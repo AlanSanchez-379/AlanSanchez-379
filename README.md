@@ -12,4 +12,4 @@ Desarrollador full-stack freelance en León, Guanajuato. Construyo aplicaciones 
 
 También desarrollo plataformas privadas para clientes, como sistemas B2B multiempresa con Next.js y Postgres, con permisos y aislamiento de datos resueltos en la base de datos.
 
-**¿Tienes un proyecto en mente?** Escríbeme y lo platicamos.
+**¿Tienes un proyecto en mente?** [Escríbeme por LinkedIn](https://www.linkedin.com/in/alan-eduardo-contreras-s%C3%A1nchez-794a922b7/) y lo platicamos.
