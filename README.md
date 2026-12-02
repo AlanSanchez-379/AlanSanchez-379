@@ -76,7 +76,7 @@ También desarrollo plataformas privadas para clientes, como sistemas B2B multie
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,nextjs,angular,flutter,tailwind&theme=dark" />
         <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,nextjs,angular,flutter,tailwind&theme=light" />
-        <img src="https://skillicons.dev/icons?i=js,ts,nextjs,angular,flutter,tailwind&theme=dark" alt="JavaScript, TypeScript, Next.js, Angular, Flutter, Tailwind CSS" height="44" />
+        <img src="https://skillicons.dev/icons?i=js,ts,nextjs,angular,flutter,tailwind&theme=dark" alt="JavaScript, TypeScript, Next.js, Angular, Flutter, Tailwind CSS" />
       </picture>
     </td>
   </tr>
@@ -86,7 +86,7 @@ También desarrollo plataformas privadas para clientes, como sistemas B2B multie
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,flask,cs,dotnet&theme=dark" />
         <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,flask,cs,dotnet&theme=light" />
-        <img src="https://skillicons.dev/icons?i=python,flask,cs,dotnet&theme=dark" alt="Python, Flask, C#, .NET" height="44" />
+        <img src="https://skillicons.dev/icons?i=python,flask,cs,dotnet&theme=dark" alt="Python, Flask, C#, .NET" />
       </picture>
     </td>
   </tr>
@@ -96,7 +96,7 @@ También desarrollo plataformas privadas para clientes, como sistemas B2B multie
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,supabase,git,vercel&theme=dark" />
         <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,supabase,git,vercel&theme=light" />
-        <img src="https://skillicons.dev/icons?i=postgres,supabase,git,vercel&theme=dark" alt="PostgreSQL, Supabase, Git, Vercel" height="44" />
+        <img src="https://skillicons.dev/icons?i=postgres,supabase,git,vercel&theme=dark" alt="PostgreSQL, Supabase, Git, Vercel" />
       </picture>
     </td>
   </tr>
@@ -106,6 +106,6 @@ También desarrollo plataformas privadas para clientes, como sistemas B2B multie
 
 ¿Tienes un proyecto en mente? Escríbeme y lo platicamos.
 
-<a href="https://www.linkedin.com/in/alan-eduardo-contreras-s%C3%A1nchez-794a922b7/"><img src="https://img.shields.io/badge/LinkedIn-Escr%C3%ADbeme-0A66C2?style=for-the-badge" alt="Escríbeme por LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/alan-eduardo-contreras-s%C3%A1nchez-794a922b7/"><img src="https://img.shields.io/badge/Escr%C3%ADbeme_por_LinkedIn-0A66C2?style=for-the-badge" alt="Escríbeme por LinkedIn" /></a>
 
 <sub>León, Guanajuato, México</sub>
